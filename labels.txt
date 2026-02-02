@@ -1,0 +1,5 @@
+Kucing
+Ayam
+Sapi
+Anjing
+Domba
